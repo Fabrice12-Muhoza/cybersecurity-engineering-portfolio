@@ -1,0 +1,5 @@
+ip.src,ip.dst,_ws.col.Protocol,frame.len,tcp.srcport,tcp.dstport,udp.srcport,udp.dstport
+192.168.1.10,8.8.8.8,DNS,78,,,,53
+192.168.1.10,142.250.190.14,TCP,150,51520,443,,
+192.168.1.11,192.168.1.1,DNS,72,,,,53
+192.168.1.10,142.250.190.14,TCP,120,51520,443,,
